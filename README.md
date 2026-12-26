@@ -3,7 +3,7 @@
 **Zeyu Hao and Liangyun Chen**  
 Northeast Normal University · Preprint · December 2026
 
-[Download the paper (PDF, 19 pages)](./Simple_n_Lie_Superalgebras_in_Characteristic_Zero.pdf?raw=true) · [LaTeX source](./Simple_n_Lie_Superalgebras_in_Characteristic_Zero.tex)
+[Read the paper (PDF, 19 pages)](./Simple_n_Lie_Superalgebras_in_Characteristic_Zero.pdf) · [LaTeX source](./Simple_n_Lie_Superalgebras_in_Characteristic_Zero.tex) · [Download both files (v1)](https://github.com/HaozeyuLinus/Simple-n-Lie-Superalgebras-in-Characteristic-Zero/releases/tag/v1)
 
 ## Abstract
 
